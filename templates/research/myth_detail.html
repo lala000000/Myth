@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article>
+  <h1>{{ object.title }}</h1>
+  <p><strong>Culture:</strong> {{ object.culture }}</p>
+  <p><strong>Region:</strong> {{ object.region }}</p>
+  <div>
+    {{ object.summary|linebreaks }}
+  </div>
+  <div>
+    {{ object.text|linebreaks }}
+  </div>
+</article>
+{% endblock %}
+
